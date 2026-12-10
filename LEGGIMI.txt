@@ -1,0 +1,9 @@
+BLUECHAT 6 MOBILE v0.3 | 64 KiB
+Richiede BlueChat6 Windows v0.3 (non compatibile con v0.2.1).
+Pubblicare soltanto index.html, style.css, wire.js, app.js, sw.js su HTTPS.
+Consigliato repository GitHub Pages separato bluechat6-long, per evitare la cache del vecchio sito. Non pubblicare codice Windows, dati personali o credenziali.
+Aprire il nuovo URL GitHub Pages in Bluefy, non Safari; avviare BLE sul PC e premere Connetti PC, selezionare il PC autorizzato.
+Il client verifica la dimensione di scrittura GATT e mostra i byte per frame. I messaggi fino a 65536 byte vengono frammentati e ricomposti, anche se contengono emoji. Controllare il contatore. Non uscire dalla pagina durante l'invio. Il trasferimento puo' essere lento a MTU ridotta.
+Se una scrittura o un controllo fallisce, riconnettere e riprovare. Non c'e' ritrasmissione automatica.
+Solo il caricamento iniziale del sito richiede Internet; nessun invio dei messaggi via Internet previsto dal codice. Cache offline non verificata in Bluefy.
+Prototipo non autenticato: solo messaggi di prova su dispositivi autorizzati. Niente chat di gruppo, inoltro 5G o cifratura end-to-end. Simulazione JS verificata, test BLE reale ancora da fare.
